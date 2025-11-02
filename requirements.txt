@@ -1,0 +1,15 @@
+# Hand2Help - Sign Language Detection Requirements
+
+# Core Dependencies
+streamlit>=1.28.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+mediapipe>=0.10.0
+tensorflow>=2.13.0
+
+# Optional but recommended
+pillow>=10.0.0
+protobuf>=3.20.0
+
+# For better performance (optional)
+# tensorflow-gpu>=2.13.0  # If you have NVIDIA GPU
